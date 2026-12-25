@@ -1,69 +1,150 @@
+<!-- ═══════════════ PROFILE HEADER ═══════════════ -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=280&section=header&text=RAGHVENDRA%20YADAV&fontSize=55&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=CLOUD%20%E2%9A%A1%20DEVOPS%20%E2%9A%A1%20AUTOMATION&descSize=20&descAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=260&section=header&text=RAGHVENDRA%20YADAV&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=CLOUD%20%7C%20DEVOPS%20%7C%20AUTOMATION&descAlignY=58&descSize=18" width="100%" />
+</p>
+
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=800&lines=Aspiring+Cloud+%26+DevOps+Engineer;Building+with+AWS+%26+Terraform;Automating+Infrastructure+with+Docker;Linux+Troubleshooting+Enthusiast;Learn.+Build.+Break.+Debug.+Repeat." />
+</h3>
+
+<p align="center">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="60" />
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="60" />
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="60" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&duration=2000&pause=600&color=00F7FF&center=true&vCenter=true&width=850&height=60&lines=ASPIRING+CLOUD+%26+DEVOPS+ENGINEER;BUILD+%E2%9A%A1+BREAK+%E2%9A%A1+DEBUG+%E2%9A%A1+REPEAT;AWS+%2B+TERRAFORM+%2B+DOCKER;LINUX+TROUBLESHOOTING+ENTHUSIAST" />
+  <img src="https://komarev.com/ghpvc/?username=raghvendra-yadav-07&label=PROFILE%20VISITORS&color=0891b2&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/raghvendra-yadav-07?label=FOLLOWERS&style=for-the-badge&color=0e7490" />
 </p>
 
-<p align="center">
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="70" />
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="70" />
-  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="70" />
-</p>
+---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=raghvendra-yadav-07&label=VISITORS&color=ff00aa&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/raghvendra-yadav-07?label=FOLLOWERS&style=for-the-badge&color=7c3aed" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" width="100%" />
-</p>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="35" /> WHO AM I
+## `01 // SYSTEM INTRODUCTION`
 
 ```yaml
 name: Raghvendra Yadav
 role: Aspiring Cloud & DevOps Engineer
 education: Bachelor of Computer Applications
 graduation: 2027
+
+interests:
+  - Cloud Computing
+  - DevOps Engineering
+  - Infrastructure Automation
+  - Linux System Administration
+  - Cloud Architecture
+
 philosophy: "Learn by building. Grow by troubleshooting."
 status: "Always upgrading..."
 ```
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" width="35" /> TECH ARSENAL
+I am passionate about building, automating, and troubleshooting modern cloud infrastructure.
+
+My focus is on understanding how real-world systems work, from provisioning infrastructure to deploying applications and investigating Linux server issues.
+
+I believe the best way to learn engineering is to build things, break them, investigate the root cause, and make them better.
+
+---
+
+## `02 // TECH ARSENAL`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,linux,git,githubactions,python,bash,grafana&theme=dark&perline=5" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=1800&pause=500&color=39FF14&center=true&vCenter=true&width=700&lines=%24+terraform+apply+...+done;%24+docker+build+...+done;%24+git+push+...+pipeline+running;%24+uptime+...+still+learning" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Infrastructure-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="35" /> CURRENT MISSION
+---
 
-| ☁️ Cloud | 🏗️ IaC | ⚙️ CI/CD | 🖥️ Linux | 📊 Monitoring |
-|:---:|:---:|:---:|:---:|:---:|
-| AWS architecture | Terraform | GitHub Actions | Server recovery | Grafana |
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4af/512.gif" width="35" /> GITHUB POWER LEVEL
+## `03 // CURRENT OPERATIONS`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=raghvendra-yadav-07&theme=radical&hide_border=true" width="75%" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=1800&pause=500&color=39FF14&center=true&vCenter=true&width=700&lines=%24+terraform+apply;%24+docker+build+-t+app+.;%24+git+push+origin+main;%24+uptime+...+still+learning" />
+</p>
+
+| Domain | Focus |
+|---|---|
+| ☁️ Cloud | AWS infrastructure and architecture |
+| 🏗️ IaC | Terraform automation |
+| 🐳 Containers | Docker, Kubernetes and application deployment |
+| ⚙️ CI/CD | GitHub Actions and deployment pipelines |
+| 🖥️ Linux | Server troubleshooting and system recovery |
+| 📊 Monitoring | Grafana and observability |
+| 🐍 Scripting | Python and Bash fundamentals |
+
+---
+
+## `04 // ENGINEERING MINDSET`
+
+```bash
+#!/bin/bash
+
+while true; do
+    LEARN
+    BUILD
+    TEST
+    BREAK
+    DEBUG
+    IMPROVE
+done
+```
+
+**Current mission:** Become a skilled Cloud / DevOps Engineer by developing practical infrastructure, automation, and troubleshooting skills.
+
+---
+
+## `05 // GITHUB TELEMETRY`
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raghvendra-yadav-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghvendra-yadav-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raghvendra-yadav-07&theme=react-dark&area=true&hide_border=true" width="100%" />
-</p>
-
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="35" /> LET'S CONNECT
-
-<p align="center">
-  <a href="https://github.com/raghvendra-yadav-07?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-ff00aa?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://streak-stats.demolab.com?user=raghvendra-yadav-07&theme=tokyonight&hide_border=true&background=020617&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" width="80%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=KEEP%20BUILDING&fontSize=30&fontColor=FFFFFF&animation=twinkling&fontAlignY=70" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raghvendra-yadav-07&bg_color=020617&color=00E5FF&line=06B6D4&point=FFFFFF&area=true&hide_border=true" width="100%" />
+</p>
+
+---
+
+## `06 // EXPLORE MY WORK`
+
+<p align="center">
+  <a href="https://github.com/raghvendra-yadav-07?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
+
+I use my repositories to document practical experiments, cloud projects, infrastructure automation, and my engineering journey.
+
+---
+
+## `07 // ESTABLISH CONNECTION`
+
+<p align="center">
+  <a href="https://github.com/raghvendra-yadav-07">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  <b>OPEN TO LEARNING · COLLABORATION · CLOUD & DEVOPS OPPORTUNITIES</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:020617&height=130&section=footer&text=KEEP%20BUILDING&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=70" width="100%" />
+</p>
+
+<p align="center">
+  <code>◈ SYSTEM STATUS: ONLINE — LEARNING — BUILDING — EVOLVING ◈</code>
 </p>
